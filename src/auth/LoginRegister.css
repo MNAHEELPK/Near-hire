@@ -1,0 +1,35 @@
+.auth-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  width: 450px;
+  max-width: 95%;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+}
+
+.form-control {
+  border-radius: 10px;
+  padding: 12px 15px;
+}
+
+.form-control:focus {
+  border-color: #4f46e5;
+  box-shadow: none;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #4f46e5, #2563eb);
+  border: none;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+

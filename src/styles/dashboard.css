@@ -1,0 +1,145 @@
+/* HERO */
+.user-hero {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  padding: 60px 0;
+}
+
+.hero-title {
+  font-size: 42px;
+  font-weight: 800;
+}
+
+.hero-subtitle {
+  opacity: 0.9;
+  margin-bottom: 30px;
+}
+
+.hero-search {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 12px;
+  max-width: 900px;
+}
+
+/* CATEGORIES */
+.category-section {
+  padding: 50px 0;
+  background: #f8fafc;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.category-card {
+  background: white;
+  border-radius: 14px;
+  padding: 28px;
+  text-align: center;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  transition: all 0.2s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-4px);
+  background: #2563eb;
+  color: white;
+}
+
+/* WORKERS */
+.workers-section {
+  padding: 50px 0;
+}
+
+/* ================= WORKER CARD ================= */
+
+.worker-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 22px;
+  height: 100%;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.worker-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+.worker-card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.worker-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.worker-name {
+  margin: 0;
+  font-weight: 700;
+}
+
+.worker-skill {
+  margin: 0;
+  font-size: 14px;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.worker-info p {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+.worker-actions {
+  margin-top: 18px;
+}
+
+
+/* REQUEST MODAL */
+
+.modal-backdrop-custom {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.modal-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  width: 420px;
+  max-width: 90%;
+}
+

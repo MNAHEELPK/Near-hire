@@ -1,0 +1,18 @@
+body {
+  background-color: #f8f9fa;
+}
+
+/* Cards */
+.card {
+  border-radius: 14px;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Buttons */
+.btn {
+  border-radius: 10px;
+}
